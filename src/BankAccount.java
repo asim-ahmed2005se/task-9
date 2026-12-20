@@ -33,4 +33,4 @@ public class BankAccount {
         System.out.println("Each person pays: $" + sharePerPerson);
     }
 }
-//branch 2 commit 1
+//branch 2 commit 2
